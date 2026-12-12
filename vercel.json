@@ -2,6 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "node scripts/build-site.mjs",
   "outputDirectory": "public",
+  "rewrites": [{ "source": "/baqb36/:path*", "destination": "/api/baqb36/:path*" }],
   "headers": [
     {
       "source": "/",

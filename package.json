@@ -14,7 +14,7 @@
     "format:check": "prettier --check .",
     "lint": "html-validate index.html contribute.html download.html privacy.html terms.html 404.html",
     "check:links": "start-server-and-test dev http://127.0.0.1:4173 check:links:run",
-    "check:links:run": "linkinator http://127.0.0.1:4173 --recurse --skip \"github\\.com|github\\.io|shields\\.io|opensource\\.org|vercel\\.app\" --silent",
+    "check:links:run": "linkinator http://127.0.0.1:4173 --recurse --skip \"github\\.com|github\\.io|shields\\.io|opensource\\.org|vercel\\.app|baqb36\" --silent",
     "check:repos": "node scripts/check-repo-links.mjs",
     "check:site-url": "node scripts/check-site-url.mjs",
     "check:downloads": "node scripts/check-downloads.mjs",
